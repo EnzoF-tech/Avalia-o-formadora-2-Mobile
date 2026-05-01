@@ -1,0 +1,93 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home" text="Home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Mudança de cor</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [style.--background]="bgColor" class="ion-padding">
+
+  <div class="sliders-container">
+    <!-- Red slider -->
+    <div class="slider-row">
+      <span class="slider-label red">R</span>
+      <ion-range
+        [(ngModel)]="red"
+        min="0"
+        max="255"
+        step="1"
+        class="range-red"
+        aria-label="Red">
+      </ion-range>
+      <span class="slider-value">{{ red }}</span>
+    </div>
+
+    <!-- Green slider -->
+    <div class="slider-row">
+      <span class="slider-label green">G</span>
+      <ion-range
+        [(ngModel)]="green"
+        min="0"
+        max="255"
+        step="1"
+        class="range-green"
+        aria-label="Green">
+      </ion-range>
+      <span class="slider-value">{{ green }}</span>
+    </div>
+
+    <!-- Blue slider -->
+    <div class="slider-row">
+      <span class="slider-label blue">B</span>
+      <ion-range
+        [(ngModel)]="blue"
+        min="0"
+        max="255"
+        step="1"
+        class="range-blue"
+        aria-label="Blue">
+      </ion-range>
+      <span class="slider-value">{{ blue }}</span>
+    </div>
+  </div>
+
+  <!-- Preview box -->
+  <div class="color-preview" [style.background]="selectedColor">
+    <span>{{ selectedColor }}</span>
+  </div>
+
+  <!-- Botão 1: muda cor do próprio botão -->
+  <ion-button
+    expand="block"
+    class="btn-color"
+    [style.--background]="btn1Color"
+    [style.--background-activated]="btn1Color"
+    (click)="applyToButton()">
+    <ion-icon name="color-fill-outline" slot="start"></ion-icon>
+    Botão 1 — Aplicar cor no botão
+  </ion-button>
+
+  <!-- Botão 2: muda cor de fundo da tela -->
+  <ion-button
+    expand="block"
+    color="secondary"
+    class="btn-bg"
+    (click)="applyToBackground()">
+    <ion-icon name="easel-outline" slot="start"></ion-icon>
+    Botão 2 — Aplicar cor no fundo
+  </ion-button>
+
+  <!-- Botão 3: back-button via RouterLink -->
+  <ion-button
+    expand="block"
+    fill="outline"
+    color="medium"
+    class="btn-back"
+    routerLink="/home">
+    <ion-icon name="arrow-back-outline" slot="start"></ion-icon>
+    Botão 3 — Voltar para Home
+  </ion-button>
+
+</ion-content>

@@ -1,0 +1,69 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Avaliação Formadora 2</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card class="student-card">
+    <div class="card-header-bg">
+      <ion-avatar class="student-avatar">
+        <img src="assets/foto.jpg" alt="Foto do aluno" />
+      </ion-avatar>
+    </div>
+
+    <ion-card-header>
+      <ion-card-subtitle>Identificação do Aluno</ion-card-subtitle>
+      <ion-card-title>Enzo Fernandes de Oliveira</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-list lines="none" class="info-list">
+        <ion-item>
+          <ion-icon name="school-outline" slot="start" color="primary"></ion-icon>
+          <ion-label>
+            <p class="label-title">Curso</p>
+            <h3>ADS — Análise e Desenvolvimento de Sistemas</h3>
+          </ion-label>
+        </ion-item>
+
+        <ion-item>
+          <ion-icon name="people-outline" slot="start" color="primary"></ion-icon>
+          <ion-label>
+            <p class="label-title">Turma / Unidade / Turno</p>
+            <h3>ADS0301M &nbsp;|&nbsp; BS &nbsp;|&nbsp; Manhã</h3>
+          </ion-label>
+        </ion-item>
+
+        <ion-item>
+          <ion-icon name="person-outline" slot="start" color="primary"></ion-icon>
+          <ion-label>
+            <p class="label-title">Professor</p>
+            <h3>Charles Bastos</h3>
+          </ion-label>
+        </ion-item>
+
+        <ion-item>
+          <ion-icon name="document-text-outline" slot="start" color="primary"></ion-icon>
+          <ion-label>
+            <p class="label-title">Avaliação</p>
+            <h3>Avaliação Formadora 2 — Competência 2</h3>
+          </ion-label>
+        </ion-item>
+
+        <ion-item>
+          <ion-icon name="key-outline" slot="start" color="secondary"></ion-icon>
+          <ion-label>
+            <p class="label-title">Palavra-chave</p>
+            <h3 class="keyword">android</h3>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+
+      <ion-button expand="block" class="navigate-btn" (click)="goToColorChange()">
+        <ion-icon name="color-palette-outline" slot="start"></ion-icon>
+        Ir para Tela 2 — Mudança de cor
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
